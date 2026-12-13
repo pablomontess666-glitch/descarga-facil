@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Descarga Fácil: programas prácticos creados por Pablo Sebastián Montes.">
+  <meta name="theme-color" content="#07142e">
+  <title>Descarga Fácil — Programas útiles, a un clic</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Descarga Fácil, inicio">
+      <img src="assets/archivo-facil.png" alt="Logo de Archivo Fácil">
+      <span>Descarga <b>Fácil</b></span>
+    </a>
+    <nav><a href="#programas">Programas</a><a href="#acerca">Acerca de</a></nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="status-dot"></span> PROGRAMAS PARA WINDOWS</span>
+        <h1>Lo que necesitás,<br><em>a un clic.</em></h1>
+        <p>Un espacio sencillo para encontrar y descargar los programas que voy creando.</p>
+        <a class="primary-link" href="#programas">Ver programas <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-logo"><img src="assets/archivo-facil.png" alt=""></div>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="catalog" id="programas">
+      <div class="section-heading">
+        <div><span class="eyebrow">CATÁLOGO</span><h2>Programas disponibles</h2></div>
+        <span id="catalog-count" class="catalog-count">Cargando…</span>
+      </div>
+      <div id="app-list" class="app-list" aria-live="polite">
+        <p class="loading">Preparando el catálogo…</p>
+      </div>
+    </section>
+
+    <section class="about" id="acerca">
+      <div class="about-mark">P</div>
+      <div><span class="eyebrow">QUIÉN ESTÁ DETRÁS</span><h2>Creado por Pablo Sebastián Montes</h2><p>Programas hechos con ganas de resolver tareas cotidianas de forma simple.</p></div>
+      <a href="mailto:pablomontess666@gmail.com">Contactarme <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Descarga Fácil</span><span>Hecho en Argentina <span class="sun">✦</span></span></footer>
+  <script src="site-config.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

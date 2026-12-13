@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Archivo Fácil",
+    "downloadUrl": "downloads/ArchivoFacil-Instalacion-Windows-x64.zip",
+    "downloadLabel": "Descargar instalador para Windows",
+    "platform": "Windows 10 y 11 · 64 bits",
+    "description": "Comprimí en ZIP o 7z y extraé RAR y muchos otros formatos directamente en tu PC.",
+    "icon": "assets/archivo-facil.png",
+    "features": ["Procesamiento local", "ZIP y 7z", "Sin suscripción"]
+  }
+]
